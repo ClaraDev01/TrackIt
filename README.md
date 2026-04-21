@@ -1,16 +1,70 @@
-# React + Vite
+# 📊 TrackIt
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A habit tracking app where you can create, manage and track your daily habits! Built with React, Vite and styled-components.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+🔗 [Access now](https://track-it-five-gules.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 📝 Create habits with custom days of the week
+- ✅ Mark habits as done daily
+- 🔥 Track your current and highest streak
+- 📈 See your daily completion percentage
+- 🔐 Login and sign up with persistent session
+- 📱 Fully responsive — works on mobile and desktop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```
+trackit/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   └── Footer.jsx
+│   ├── contexts/
+│   │   ├── UserContext.jsx
+│   │   └── TodayContext.jsx
+│   ├── pages/
+│   │   ├── LoginPage.jsx
+│   │   ├── SignUpPage.jsx
+│   │   ├── HabitsPage.jsx
+│   │   └── TodayPage.jsx
+│   ├── services/
+│   │   └── api.js
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+└── package.json
+```
+## 🎯 How to Use
+
+1. Create an account or log in
+2. Go to **Hábitos** and add your daily habits
+3. Select which days of the week each habit should be done
+4. Go to **Hoje** every day and check off your completed habits
+5. Track your streaks and daily completion percentage!
+
+## 💻 How to Run Locally
+
+```bash
+git clone https://github.com/ClaraDev01/TrackIt.git
+cd TrackIt
+npm install
+npm run dev
+```
+
+## 📚 Developed as part of
+
+Driven Education Fullstack Bootcamp — rebuilt with cleaner code structure and improved organization.
+
+---
+
+<div align="center">Made with ❤️ and good habits 📊</div>
